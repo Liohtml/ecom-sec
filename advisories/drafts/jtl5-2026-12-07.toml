@@ -1,0 +1,16 @@
+# Automatisch erzeugte Entwürfe vom 2026-12-07 – NICHT aktiv (draft = true).
+# Versionsbereiche und Titel prüfen, dann nach advisories/<platform>.toml übernehmen
+# und `draft` entfernen. Siehe docs/ADVISORIES.md.
+
+[[advisory]]
+id = "CVE-2026-125061"
+platform = "jtl5"
+title = "The administration page \"Offene\nBestellungen\" (open orders) of the JTL PayPal Checkout plugin for JTL-Shop outputs the\ncustomer name of pending orders without o"
+severity = "critical"
+score = 8.5
+affected = []
+fixed_in = []
+reference = "https://www.jtl-software.com/de/security/sicherheitshinweis-paypal-checkout-plugin_xss/"
+published = 2026-11-19
+source = "nvd"
+draft = true
