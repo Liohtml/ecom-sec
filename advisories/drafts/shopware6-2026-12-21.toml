@@ -1,0 +1,16 @@
+# Automatisch erzeugte Entwürfe vom 2026-12-21 – NICHT aktiv (draft = true).
+# Versionsbereiche und Titel prüfen, dann nach advisories/<platform>.toml übernehmen
+# und `draft` entfernen. Siehe docs/ADVISORIES.md.
+
+[[advisory]]
+id = "CVE-2026-149355"
+platform = "shopware6"
+title = "Shopware 6 contained an SQL injection vulnerability in\nthe Store API. An unauthenticated remote attacker with a valid Sales Channel\naccess key could have been a"
+severity = "critical"
+score = 8.6
+affected = []
+fixed_in = []
+reference = "https://github.com/shopware/shopware/security/advisories/GHSA-p37c-pm9p-7vm5"
+published = 2026-12-15
+source = "nvd"
+draft = true
